@@ -1,0 +1,5 @@
+*.csv
+*.gz
+*.zip
+*.sas7bdat
+data/
